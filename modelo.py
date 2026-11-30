@@ -1,6 +1,5 @@
 from datetime import datetime
 
-
 class Viaje:
     def __init__(self, codigo, hora_salida, precio, asientos):
         self.codigo = codigo
